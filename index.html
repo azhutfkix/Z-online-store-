@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zaharaddeen Online Shopping</title>
+
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #2c3e50;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: white;
+}
+
+.nav-link:hover {
+    color: #3498db;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd47') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem;
+}
+
+/* About */
+.about {
+    max-width: 1000px;
+    margin: 3rem auto;
+    background: white;
+    padding: 2rem;
+}
+
+/* Products */
+.products {
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 2rem;
+}
+
+.products h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.product-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Contact */
+.contact {
+    max-width: 1000px;
+    margin: 3rem auto;
+    background: white;
+    padding: 2rem;
+}
+
+/* Footer */
+.footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+    </style>
+
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">Zaharaddeen</div>
+        <ul class="nav-menu">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#products" class="nav-link">Products</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<section id="home" class="hero">
+    <h1>Welcome to Zaharaddeen Online Shopping</h1>
+    <p>Shop the latest fashion items</p>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>We sell high-quality fashion items including shirts, sneakers, caps, and jeans.</p>
+</section>
+
+<section id="products" class="products">
+    <h2>Our Products</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="https://source.unsplash.com/400x300/?shirt,fashion">
+            <h3>Shirts</h3>
+            <p>Stylish and comfortable shirts</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://source.unsplash.com/400x300/?sneakers">
+            <h3>Sneakers</h3>
+            <p>Trendy sneakers for everyday use</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://source.unsplash.com/400x300/?cap,hat">
+            <h3>Caps</h3>
+            <p>Cool caps for your style</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://source.unsplash.com/400x300/?jeans">
+            <h3>Jeans</h3>
+            <p>Premium jeans collection</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: 2k23mulki@gmail.com</p>
+    <p>Phone: 08032365309</p>
+    <p>Kano, Nigeria</p>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Zaharaddeen Online Shopping</p>
+</footer>
+
+</body>
+</html>
